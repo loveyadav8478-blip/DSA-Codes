@@ -23,6 +23,24 @@ public class CircularQueueArray {
             }
             size++;
         }
+        public void addM(int val){
+            if(size==n){
+                System.out.println("Queue is full");
+                return;
+            }
+            arr[r] = val;
+            r = (r+1)%n;
+            size++;
+        }
+        public int removeM(){
+            if(size==0){
+                System.out.println("Queue is Empty");
+                return -1;
+            }
+            int e = arr[f];
+            f = (f+1)%n;
+            return e;
+        }
         public int remove() throws Exception{
             if (size == 0) {
                 throw new Exception("Queue is empty!");

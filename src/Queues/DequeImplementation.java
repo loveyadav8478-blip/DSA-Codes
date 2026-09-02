@@ -10,7 +10,7 @@ public class DequeImplementation {
                 System.out.println("Dequeue if full!");
                 return;
             }
-            else if (size == 0) {
+            else if (size == 0) {//Empty Deque
                 f = r = 0;
             }
             else{

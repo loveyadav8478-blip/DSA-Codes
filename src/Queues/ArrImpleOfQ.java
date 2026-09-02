@@ -49,8 +49,7 @@ public class ArrImpleOfQ {
             return arr[f];
         }
         public boolean isEmpty(){
-            if (size == 0) return true;
-            return false;
+            return size == 0;
         }
     }
     public static void main(String[] args) {
