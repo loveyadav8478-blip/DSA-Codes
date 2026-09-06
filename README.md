@@ -1,10 +1,10 @@
-# DSA-Codes 🚀
+# DSA-Codes
 
 A structured collection of **Data Structures & Algorithms** implementations in Java — built while learning, practicing, and revising core CS fundamentals. Every folder covers a specific topic with clean, well-commented code that can be used for interview prep, revision, or reference.
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 | Folder | Topic |
 |---|---|
@@ -38,7 +38,7 @@ A structured collection of **Data Structures & Algorithms** implementations in J
 
 ---
 
-## 🎯 Purpose
+## Purpose
 
 This repository serves as:
 - A **personal DSA notebook** for interview and placement preparation
@@ -47,14 +47,7 @@ This repository serves as:
 
 ---
 
-## 🛠️ Tech Stack
-
-- **Language:** Java
-- **IDE:** IntelliJ IDEA / VS Code (any Java-supported IDE)
-
----
-
-## ▶️ How to Run
+##  How to Run
 
 1. Clone the repository
    ```bash
@@ -72,7 +65,7 @@ This repository serves as:
 
 ---
 
-## 📈 Progress
+##  Progress
 
 - [x] Java Basics
 - [x] Arrays & Strings
@@ -89,18 +82,18 @@ This repository serves as:
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 This is primarily a personal learning repo, but suggestions, corrections, or optimized solutions are always welcome — feel free to open an issue or a pull request.
 
 ---
 
-## ⭐ Support
+##  Support
 
 If you find this helpful for your own DSA journey, consider giving the repo a ⭐ — it keeps the motivation going!
 
 ---
 
-### 👤 Author
+###  Author
 **Love Yadav**
 GitHub: [@loveyadav8478-blip](https://github.com/loveyadav8478-blip)
