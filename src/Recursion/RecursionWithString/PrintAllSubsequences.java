@@ -2,7 +2,7 @@ package Recursion.RecursionWithString;
 import Strings_And_Stringsbuilder.PrettyPrinting;
 public class PrintAllSubsequences {
     public static void main(String[] args) {
-        PPSQ("Java","");
+        PPSQ("abc","");
     }
     static void PPSQ(String str, String currAns){
         if (str.isEmpty()) {
