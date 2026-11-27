@@ -1,8 +1,19 @@
 package Graph;
 
 import java.util.Arrays;
+import java.util.Comparator;
 
 public class DSUfindAndUnion {
+    static void main() {
+        System.out.println(Integer.MAX_VALUE);
+        int[][] p = {{1,2},{3,2},{2,5}};
+        Arrays.sort(p,(new Comparator<int[]>() {
+            @Override
+            public int compare(int[] o1, int[] o2) {
+                return 0;
+            }
+        }));
+    }
 //    Without Path Compression
     public static int find(int i,int[] parent){
         if(i==parent[i]) return i;

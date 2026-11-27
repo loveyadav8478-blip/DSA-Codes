@@ -46,7 +46,7 @@ public class preInPost {
     public static void bfs(Node root){
         Queue<Node> q = new ArrayDeque<>();
         if(root!=null) q.add(root);
-        while(q.size()!=0){
+        while(!q.isEmpty()){
             Node temp = q.remove();
             if(temp.left != null) q.add(temp.left);
             if(temp.right != null) q.add(temp.right);
@@ -75,7 +75,7 @@ public class preInPost {
         bottomBoundry(root.left);
         bottomBoundry(root.right);
     }
-    public static void main(String[] args) {
+    static void main(String[] args) {
         Node root = new Node(1);
         Node a = new Node(2);
         Node b = new Node(3);

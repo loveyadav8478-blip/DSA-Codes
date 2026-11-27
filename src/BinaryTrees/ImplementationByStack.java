@@ -14,7 +14,7 @@ public class ImplementationByStack {
         if(root==null) return ans;
         Stack<Node> st = new Stack<>();
         st.push(root);
-        while (st.size()>0){
+        while (!st.isEmpty()){
             Node node = st.pop();
             ans.add(node.val);
             if(node.left!=null) st.push(node.left);
@@ -27,7 +27,7 @@ public class ImplementationByStack {
         if(root==null) return ans;
         Stack<Node> st = new Stack<>();
         st.push(root);
-        while (st.size()>0){
+        while (!st.isEmpty()){
             Node node = st.pop();
             if(node.left!=null) st.push(node.left);
             if(node.right!=null) st.push(node.right);
@@ -40,7 +40,7 @@ public class ImplementationByStack {
         List<Integer> ans = new ArrayList<>();
         Stack<Node> st = new Stack<>();
         Node node = root;
-        while(st.size()!=0 || node!=null){
+        while(!st.isEmpty() || node!=null){
             if (node!=null) {
                 st.push(node);
                 node = node.left;
@@ -54,7 +54,7 @@ public class ImplementationByStack {
         return ans;
     }
 
-    public static void main(String[] args) {
+    static void main(String[] args) {
         Node root = new Node(1);
         Node a = new Node(2);
         Node b = new Node(3);
